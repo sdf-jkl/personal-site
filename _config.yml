@@ -1,13 +1,12 @@
 theme: minima
 title: Konstantin Tarasov
 author: Kosta Tarasov
-description: Personal site, resume, and occasional writing on data systems.
+description: Software engineer working on data systems.
 url: https://sdf-jkl.github.io
 baseurl: /personal-site
 show_excerpts: true
 header_pages:
   - about.md
-  - resume.md
   - blog.md
 github_url: https://github.com/sdf-jkl
 linkedin_url: https://www.linkedin.com/in/kostatarasov/

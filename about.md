@@ -6,17 +6,10 @@ permalink: /
 
 <div class="about-hero">
   <div>
-    <p>Hi, I'm Kosta. I'm a software engineer focused on the modern data stack, with active contributions to Apache Arrow (arrow-rs) and DataFusion.</p>
-
-    <p>I care about fast, reliable analytics infrastructure, and I like working close to the query engine and execution layer.</p>
-
-    <p>Outside of work I do BJJ, love maps and public transit.</p>
-
-    <p>Father of three cats with my girlfriend.</p>
+    <p>Hi, I'm Kosta. I'm a software engineer working on data systems.</p>
+    <p>I'm an <a href="https://github.com/apache/arrow-rs">arrow-rs</a> committer, a <a href="https://github.com/apache/datafusion">DataFusion</a> contributor, and a maintainer of <a href="https://github.com/datafusion-contrib/datafusion-variant">datafusion-variant</a>.</p>
   </div>
-  <div class="about-photo-wrap" data-caption="me and Ivy">
-    <img class="about-photo" src="{{ "/assets/images/kosta.jpg" | relative_url }}" alt="Kosta Tarasov portrait">
-  </div>
+  <img class="about-photo" src="{{ "/assets/images/kosta-portrait.jpg" | relative_url }}" alt="Portrait of Kosta Tarasov" width="400" height="400">
 </div>
 
 Find me online:

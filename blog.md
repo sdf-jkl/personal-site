@@ -4,8 +4,6 @@ permalink: /blog/
 layout: page
 ---
 
-Short notes on engineering work, data systems, and open source.
-
 {% if site.posts.size > 0 %}
 ## Posts
 <ul class="post-list">
@@ -22,5 +20,5 @@ Short notes on engineering work, data systems, and open source.
   {% endfor %}
 </ul>
 {% else %}
-No posts yet. Check back soon.
+No posts yet.
 {% endif %}

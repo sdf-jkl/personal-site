@@ -64,7 +64,7 @@ a:hover {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 24px;
-  align-items: center;
+  align-items: start;
 }
 
 @media (min-width: 760px) {
@@ -75,6 +75,7 @@ a:hover {
 
 .about-photo {
   width: 100%;
+  height: auto;
   max-width: 240px;
   border-radius: 18px;
   border: 1px solid var(--border);
